@@ -1,0 +1,1 @@
+SELECT * FROM junejdbc.employee;
